@@ -1,0 +1,11 @@
+/project/workspace/src/TechBuddy.Core/bin/Debug/net8.0/TechBuddy.Core.deps.json
+/project/workspace/src/TechBuddy.Core/bin/Debug/net8.0/TechBuddy.Core.dll
+/project/workspace/src/TechBuddy.Core/bin/Debug/net8.0/TechBuddy.Core.pdb
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/TechBuddy.Core.GeneratedMSBuildEditorConfig.editorconfig
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/TechBuddy.Core.AssemblyInfoInputs.cache
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/TechBuddy.Core.AssemblyInfo.cs
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/TechBuddy.Core.csproj.CoreCompileInputs.cache
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/TechBuddy.Core.dll
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/refint/TechBuddy.Core.dll
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/TechBuddy.Core.pdb
+/project/workspace/src/TechBuddy.Core/obj/Debug/net8.0/ref/TechBuddy.Core.dll

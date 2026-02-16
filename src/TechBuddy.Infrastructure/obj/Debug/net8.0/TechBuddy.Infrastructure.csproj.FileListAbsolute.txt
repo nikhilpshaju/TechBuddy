@@ -1,0 +1,17 @@
+/project/workspace/src/TechBuddy.Infrastructure/bin/Debug/net8.0/TechBuddy.Infrastructure.deps.json
+/project/workspace/src/TechBuddy.Infrastructure/bin/Debug/net8.0/TechBuddy.Infrastructure.runtimeconfig.json
+/project/workspace/src/TechBuddy.Infrastructure/bin/Debug/net8.0/TechBuddy.Infrastructure.dll
+/project/workspace/src/TechBuddy.Infrastructure/bin/Debug/net8.0/TechBuddy.Infrastructure.pdb
+/project/workspace/src/TechBuddy.Infrastructure/bin/Debug/net8.0/TechBuddy.Core.dll
+/project/workspace/src/TechBuddy.Infrastructure/bin/Debug/net8.0/TechBuddy.Core.pdb
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.csproj.AssemblyReference.cache
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.AssemblyInfoInputs.cache
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.AssemblyInfo.cs
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.csproj.CoreCompileInputs.cache
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBudd.2EC8336C.Up2Date
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.dll
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/refint/TechBuddy.Infrastructure.dll
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.pdb
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/TechBuddy.Infrastructure.genruntimeconfig.cache
+/project/workspace/src/TechBuddy.Infrastructure/obj/Debug/net8.0/ref/TechBuddy.Infrastructure.dll

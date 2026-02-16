@@ -1,0 +1,15 @@
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBuddy.Application.csproj.AssemblyReference.cache
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBuddy.Application.GeneratedMSBuildEditorConfig.editorconfig
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBuddy.Application.AssemblyInfoInputs.cache
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBuddy.Application.AssemblyInfo.cs
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBuddy.Application.csproj.CoreCompileInputs.cache
+/project/workspace/src/TechBuddy.Application/bin/Debug/net8.0/TechBuddy.Application.deps.json
+/project/workspace/src/TechBuddy.Application/bin/Debug/net8.0/TechBuddy.Application.dll
+/project/workspace/src/TechBuddy.Application/bin/Debug/net8.0/TechBuddy.Application.pdb
+/project/workspace/src/TechBuddy.Application/bin/Debug/net8.0/TechBuddy.Core.dll
+/project/workspace/src/TechBuddy.Application/bin/Debug/net8.0/TechBuddy.Core.pdb
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBudd.89095354.Up2Date
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBuddy.Application.dll
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/refint/TechBuddy.Application.dll
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/TechBuddy.Application.pdb
+/project/workspace/src/TechBuddy.Application/obj/Debug/net8.0/ref/TechBuddy.Application.dll

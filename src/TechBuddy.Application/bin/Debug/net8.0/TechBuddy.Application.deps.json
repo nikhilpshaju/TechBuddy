@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "TechBuddy.Application/1.0.0": {
+        "dependencies": {
+          "TechBuddy.Core": "1.0.0"
+        },
+        "runtime": {
+          "TechBuddy.Application.dll": {}
+        }
+      },
+      "TechBuddy.Core/1.0.0": {
+        "runtime": {
+          "TechBuddy.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TechBuddy.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "TechBuddy.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
